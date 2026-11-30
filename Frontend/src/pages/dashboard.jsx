@@ -251,7 +251,7 @@ const Dashboard = () => {
             </p>
 
             <button
-              onClick={() => navigate("/create-group")}
+              onClick={() => navigate("/creategroup")}
               className="rounded-xl bg-[#211F1B] px-5 py-3 font-semibold text-[#F8DFA8] transition hover:bg-[#39352F]"
             >
               + Create your first group
