@@ -127,7 +127,7 @@ category and all purchased items with their amounts from this receipt.
 Choose exactly one category:
 - Food: restaurants, cafes, groceries, food
 - Shopping: clothes, electronics, retail
-- Transit: taxi, bus, train, fuel
+- Transit: taxi, bus, train, fuel, commute and and any form of transpoert
 - Stay: hotels, accommodation
 - Fun: movies, games, entertainment
 - miscellaneous: anything that doesn't fit above.
